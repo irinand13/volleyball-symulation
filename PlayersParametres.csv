@@ -1,0 +1,140 @@
+Team: NetNinjas
+PlayerName,Morale,Energy,Skill,IsInjured
+Olga,75,95,90,false
+Emily,89,100,66,false
+Kate,58,90,93,false
+Maria,90,69,75,false
+Sofia,68,89,81,false
+Lisa,88,90,85,false
+Kate,90,69,75,false
+
+Team: ZMD Hybrydy
+PlayerName,Morale,Energy,Skill,IsInjured
+Patrycja,84,73,80,false
+Wiktoria,64,74,66,false
+Justyna,69,77,72,false
+Aurelia,86,72,71,false
+Jadwiga,84,74,72,false
+Renata,73,82,68,false
+Iga,79,69,85,false
+
+Team: AirForce
+PlayerName,Morale,Energy,Skill,IsInjured
+Gabriela,85,70,82,false
+Milena,60,73,64,false
+Elina,87,89,78,false
+Marta,60,78,60,false
+Karina,85,73,81,false
+Stefania,64,83,67,false
+Barbara,83,65,82,false
+
+Team: Gotowe na wszystko
+PlayerName,Morale,Energy,Skill,IsInjured
+Natalia,88,72,79,false
+Jagoda,62,76,70,false
+Aniela,65,73,71,false
+Monika,84,74,68,false
+Beata,79,71,70,false
+Izabela,70,85,69,false
+Klaudia,75,68,81,false
+
+Team: Storm Queens
+PlayerName,Morale,Energy,Skill,IsInjured
+Lidia,95,63,88,false
+Izabella,66,91,85,false
+Jowita,88,70,64,false
+Halina,90,64,81,false
+Grażyna,85,78,70,false
+Oktawia,65,95,71,false
+Irena,67,79,82,false
+
+Team: Pantery
+PlayerName,Morale,Energy,Skill,IsInjured
+Amelia,92,61,85,false
+Dominika,74,63,78,false
+Katarzyna,90,88,84,false
+Urszula,95,67,65,false
+Aldona,72,60,90,false
+Marianna,64,94,70,false
+Matylda,85,62,90,false
+
+Team: Spikers
+PlayerName,Morale,Energy,Skill,IsInjured
+Paulina,91,74,89,false
+Alicja,82,63,91,false
+Lucyna,70,80,76,false
+Beata,94,60,68,false
+Jolanta,85,77,82,false
+Teresa,63,93,74,false
+Rozalia,79,60,92,false
+
+Team: Odlotowe agentki
+PlayerName,Morale,Energy,Skill,IsInjured
+Weronika,90,80,75,false
+Kalina,67,75,74,false
+Sylwia,60,68,65,false
+Bożena,81,70,69,false
+Agnieszka,84,73,70,false
+Wanda,76,78,70,false
+Celina,72,70,78,false
+
+Team: AirForce
+PlayerName,Morale,Energy,Skill,IsInjured
+Gabriela,95,72,82,false
+Milena,70,75,64,false
+Elina,97,88,78,false
+Marta,70,82,60,false
+Karina,95,79,81,false
+Stefania,74,89,67,false
+Barbara,93,65,82,false
+
+Team: Spikers
+PlayerName,Morale,Energy,Skill,IsInjured
+Paulina,100,74,89,false
+Alicja,92,56,91,false
+Lucyna,80,87,76,false
+Beata,100,68,68,false
+Jolanta,95,85,82,false
+Teresa,73,100,74,false
+Rozalia,89,57,92,false
+
+Team: Storm Queens
+PlayerName,Morale,Energy,Skill,IsInjured
+Lidia,100,71,88,false
+Izabella,76,91,85,false
+Jowita,98,87,64,false
+Halina,100,59,81,false
+Grażyna,95,82,70,false
+Oktawia,75,95,71,false
+Irena,77,91,82,false
+
+Team: NetNinjas
+PlayerName,Morale,Energy,Skill,IsInjured
+Olga,85,96,90,false
+Emily,99,95,66,false
+Kate,68,92,93,false
+Maria,100,70,75,false
+Sofia,78,100,81,false
+Lisa,98,100,85,false
+Kate,100,68,75,false
+
+Team: Spikers
+PlayerName,Morale,Energy,Skill,IsInjured
+Alicja,100,58,91,false
+Lucyna,90,91,76,false
+Beata,100,70,68,false
+Jolanta,100,84,82,false
+Teresa,83,100,74,false
+Rozalia,99,63,92,false
+Joanna,76,90,65,false
+
+Team: Storm Queens
+PlayerName,Morale,Energy,Skill,IsInjured
+Lidia,100,74,88,false
+Izabella,86,85,85,false
+Jowita,100,93,64,false
+Halina,100,60,81,false
+Grażyna,100,86,70,false
+Oktawia,85,100,71,false
+Irena,87,100,82,false
+

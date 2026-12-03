@@ -1,0 +1,15 @@
+Match,Team,Set1,Set2,Set3,Attacks,Blocks,Receives,Saves,Winner
+NetNinjas vs ZMD Hybrydy,NetNinjas,25,25,25,4,14,32,3,YES
+NetNinjas vs ZMD Hybrydy,ZMD Hybrydy,15,10,19,11,2,7,15,NO
+AirForce vs Gotowe na wszystko,AirForce,25,25,25,10,2,12,3,YES
+AirForce vs Gotowe na wszystko,Gotowe na wszystko,18,22,6,4,1,4,16,NO
+Storm Queens vs Pantery,Storm Queens,21,25,25,13,9,6,19,YES
+Storm Queens vs Pantery,Pantery,25,19,12,16,3,34,13,NO
+Spikers vs Odlotowe agentki,Spikers,25,25,25,6,4,19,8,YES
+Spikers vs Odlotowe agentki,Odlotowe agentki,15,13,10,11,0,3,13,NO
+AirForce vs Spikers,AirForce,12,27,14,25,15,30,11,NO
+AirForce vs Spikers,Spikers,25,25,25,13,9,42,35,YES
+Storm Queens vs NetNinjas,Storm Queens,25,18,25,27,13,37,37,YES
+Storm Queens vs NetNinjas,NetNinjas,23,25,23,12,43,91,6,NO
+Spikers vs Storm Queens,Spikers,9,20,12,30,20,80,54,NO
+Spikers vs Storm Queens,Storm Queens,25,25,25,42,30,62,45,YES
