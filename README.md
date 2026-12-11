@@ -67,3 +67,19 @@ src/
 │   └── Attacker, Blocker, Libero, Receiver, Setter
 └── test/java/                     # unit tests
 ```
+## Authors and contributions
+
+This project was developed by a team of two.
+
+### Irina Andrieieva
+- Designed the abstract `Player` class and the five player positions
+- Implemented team management: lineup selection, injuries and substitutions
+- Wrote unit tests for players and teams
+
+### Kristina Andrieieva
+- Implemented the match and set logic, including rallies and scoring
+- Built the tournament stages and set up the teams
+- Added CSV export and wrote unit tests for matches and sets
+
+### Shared work
+- Project design, debugging and documentation
